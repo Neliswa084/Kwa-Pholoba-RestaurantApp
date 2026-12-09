@@ -3,7 +3,7 @@ import dotenv from 'dotenv'
 
 dotenv.config()
 
-types.setTypeParser(1082, (value) => value);
+types.setTypeParser(1700, (value) => parseFloat(value))
 
 const pool = process.env.DATABASE_URL
     ? new Pool({
