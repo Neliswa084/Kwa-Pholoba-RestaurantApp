@@ -4,6 +4,7 @@ import { testDbConnection } from "./config/database"
 import { initDb } from "./config/initDb"
 import cors from "cors"
 import categoryRoutes from "./routes/categoryRoutes"
+import foodRoutes from "./routes/foodRoutes"
 
 
 
@@ -20,6 +21,7 @@ const startServer = async () => {
     app.use(cors())
 
     app.use("/api/categories", categoryRoutes)
+    app.use("/api/foods", foodRoutes)
 
     app.listen(PORT, () => {
         console.log(`Server is running on http://localhost:${PORT}`)
