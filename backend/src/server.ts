@@ -6,6 +6,7 @@ import cors from "cors"
 import categoryRoutes from "./routes/categoryRoutes"
 import foodRoutes from "./routes/foodRoutes"
 import authRoutes from "./routes/authRoutes"
+import orderRoutes from "./routes/orderRoutes"
 
 
 
@@ -24,6 +25,7 @@ const startServer = async () => {
     app.use("/api/categories", categoryRoutes)
     app.use("/api/foods", foodRoutes)
     app.use("/api/auth", authRoutes)
+    app.use("/api/orders", orderRoutes)
 
     app.listen(PORT, () => {
         console.log(`Server is running on http://localhost:${PORT}`)
