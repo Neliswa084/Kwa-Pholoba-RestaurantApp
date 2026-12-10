@@ -5,7 +5,7 @@ dotenv.config()
 
 types.setTypeParser(1700, (value) => parseFloat(value))
 
-const pool = process.env.DATABASE_URL
+export const pool = process.env.DATABASE_URL
     ? new Pool({
         connectionString: process.env.DATABASE_URL,
         ssl: { rejectUnauthorized: false },
